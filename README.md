@@ -1,8 +1,5 @@
  <!-- ═══════════════ BACK-UPS ═══════════════ -->
 <div align="center">
-
-# `back-ups`
-
 <p>
   <a href="https://vice.dog">
     <img src="https://img.shields.io/badge/WEBSITE-vice.dog-4C8DFF?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=05070f" alt="Website"/>
@@ -22,13 +19,7 @@
 
 <!-- ═══════════════ ABOUT ═══════════════ -->
 
-## `~/about`
-
-<div align="center">
-
-**building things because why not.**
-
-<a href="https://www.vice.dog">vice.dog</a>
+## <a href="https://www.vice.dog">vice.dog</a>
 
 </div>
 
@@ -73,8 +64,6 @@
 
 ────────────────────────────────────────────────────────────────────
 ```
-
-<sub>back-ups © 2026 • built with curiosity.</sub>
 
 </div>
 
