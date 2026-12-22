@@ -1,25 +1,16 @@
- <!-- ═══════════════ BACK-UPS ═══════════════ -->
-<div align="center">
-<p>
-  <a href="https://vice.dog">
-    <img src="https://img.shields.io/badge/WEBSITE-vice.dog-4C8DFF?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=05070f" alt="Website"/>
-  </a>
-  <a href="https://github.com/back-ups">
-    <img src="https://img.shields.io/badge/GITHUB-back--ups-161b22?style=for-the-badge&logo=github&logoColor=white&labelColor=05070f" alt="GitHub"/>
-  </a>
-</p>
+<!-- ═══════════════ BACK-UPS ═══════════════ -->
 
+<div align="center">
+
+<a href="https://vice.dog">
+  <img src="https://img.shields.io/badge/WEBSITE-vice.dog-4C8DFF?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=05070f" alt="Website"/>
+</a>
+<a href="https://github.com/back-ups">
+  <img src="https://img.shields.io/badge/GITHUB-back--ups-161b22?style=for-the-badge&logo=github&logoColor=white&labelColor=05070f" alt="GitHub"/>
+</a>
 <a href="https://github.com/back-ups">
   <img src="https://komarev.com/ghpvc/?username=back-ups&style=for-the-badge&color=4C8DFF&label=PROFILE+VIEWS" alt="Profile views"/>
 </a>
-
-</div>
-
----
-
-<!-- ═══════════════ ABOUT ═══════════════ -->
-
-## <a href="https://www.vice.dog">vice.dog</a>
 
 </div>
 
@@ -63,9 +54,3 @@
                               ~ alcool club
 
 ────────────────────────────────────────────────────────────────────
-```
-
-</div>
-
-<img src="https://komarev.com/ghpvc/?username=back-ups&style=pixel" alt=""/>
-
