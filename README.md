@@ -47,10 +47,10 @@
 <div align="center">
 
 ```text
-────────────────────────────────────────────────────────────────────
+ 
 
        "learn a little everyday so ignorance is never an excuse."
 
                               ~ alcool club
 
-────────────────────────────────────────────────────────────────────
+ 
