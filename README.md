@@ -3,8 +3,6 @@
 
 # `back-ups`
 
-### `> just · build · what · you · need`
-
 <p>
   <a href="https://vice.dog">
     <img src="https://img.shields.io/badge/WEBSITE-vice.dog-4C8DFF?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=05070f" alt="Website"/>
